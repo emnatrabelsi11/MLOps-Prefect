@@ -1,0 +1,16 @@
+prefect
+pandas
+scikit-learn
+joblib
+fastapi<0.155.0
+black
+pylint
+bandit
+pytest
+pandas
+scikit-learn
+joblib
+fastapi<0.155.0prefect
+pandas
+scikit-learn
+joblib
